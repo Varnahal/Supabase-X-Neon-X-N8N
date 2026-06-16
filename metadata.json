@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Pedidos",
+  "description": "Sistema de registro de pedidos com Supabase no cliente e visualização de pedidos com Neon/Postgres no painel do administrador.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
